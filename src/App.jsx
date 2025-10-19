@@ -1,8 +1,7 @@
 
 import './App.css'
-import Footer from './components/Footer'
-
 import Nabvar from './components/Nabvar'
+import Footer from './components/Footer'
 
 function App() {
   
